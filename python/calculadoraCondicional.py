@@ -1,13 +1,16 @@
-print("=========================")
-print("           MI CALCULADORA")
-print("=========================")
+print("=================================")
+print("MI CALCULADORA")
+print("=================================")
+
 while True:
     print("")
-    print("¿que operación deseas realizar?")
-    print("1. sumar")
-    print("2. resta")     
+    print("¿Que operación deseas realizar?")
+    print("1. multiplicacion")
+    print("2. restar")
     print("3. salir")
-    print("-------------------------------")
+    print("--------------------------------")
 
-    if opcion== "1"
-    num1
+opcion==input("elige una opción: ")
+
+if opcion =="1":
+    num1 = input("ingresa el primer número")
